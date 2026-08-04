@@ -1,5 +1,7 @@
 # SauceDemo Automation Framework
 
+![Run Selenium Tests](https://github.com/Arsil77/saucedemo-automation-framework/actions/workflows/ci.yml/badge.svg)
+
 A Selenium + Java test automation framework built for SauceDemo, covering login, cart, and checkout flows using the Page Object Model design pattern, data-driven testing, and automated HTML reporting.
 
 ## Tech Stack
