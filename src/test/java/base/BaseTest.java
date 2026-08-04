@@ -37,6 +37,14 @@ public class BaseTest {
         WebDriverManager.chromedriver().setup();
 
         ChromeOptions options = new ChromeOptions();
+        
+        options.addArguments("--disable-features=PasswordLeakDetection");
+        options.setExperimentalOption("prefs", java.util.Map.of(
+        	    "credentials_enable_service", false,
+        	    "profile.password_manager_enabled", false,
+        	    "profile.password_manager_leak_detection", false
+        	));
+        	options.addArguments("--incognito");
 
         // GitHub Actions sets the "CI" environment variable automatically.
         // If it's present, we run Chrome headless (no visible window).

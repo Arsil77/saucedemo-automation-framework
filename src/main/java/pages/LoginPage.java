@@ -38,6 +38,10 @@ public class LoginPage {
         clickLogin();
     }
 
+    public boolean isLoginSuccessful() {
+        return driver.getCurrentUrl().contains("inventory.html");
+    }
+
     public String getErrorMessage() {
         WebElement error = driver.findElement(errorMessage);
         return error.getText();
@@ -45,8 +49,5 @@ public class LoginPage {
 
     public boolean isErrorDisplayed() {
         return driver.findElements(errorMessage).size() > 0;
-    }
-    public boolean isLoginSuccessful() {
-        return driver.getCurrentUrl().contains("inventory.html");
     }
 }
