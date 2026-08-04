@@ -49,6 +49,12 @@ mvn clean test
 
 After the run completes, open the generated report at reports/TestReport_<timestamp>.html in a browser.
 
+## Sample Report
+
+![Sample Extent Report](./reports/report-screenshot.png)
+
+A full sample report is also available at `reports/sample-report.html` — download and open it in a browser to explore interactively.
+
 ## About This Project
 
 This project was built as part of my learning journey into test automation, applying core Selenium and TestNG concepts (Page Object Model, explicit waits, data-driven testing, and reporting) on a realistic e-commerce workflow.
