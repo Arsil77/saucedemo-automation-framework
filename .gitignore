@@ -1,0 +1,22 @@
+# Compiled class files
+target/
+*.class
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# Maven
+.m2/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Extent Reports - ignore all except one sample we'll keep manually
+reports/*
+!reports/sample-report.html
+
+# TestNG auto-generated output
+test-output/
