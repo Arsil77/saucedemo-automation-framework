@@ -17,6 +17,7 @@ Thumbs.db
 # Extent Reports - ignore all except one sample we'll keep manually
 reports/*
 !reports/sample-report.html
+!reports/report-screenshot.png
 
 # TestNG auto-generated output
 test-output/
